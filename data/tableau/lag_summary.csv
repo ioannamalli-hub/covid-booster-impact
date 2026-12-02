@@ -1,0 +1,5 @@
+campaign,outcome,outcome_label,peak_uptake_week,outcome_peak_week,lag_weeks,window_average,settled_below_average_from,weeks_until_settled
+2021 booster (all adults),hospital_admissions,Hospital admissions,2021-12-13,2022-01-03,3,5478.1,2023-04-03,68
+2021 booster (all adults),covid_deaths,COVID deaths,2021-12-13,2022-01-17,5,488.0,2022-11-07,47
+Autumn 2024 booster (65+),hospital_admissions,Hospital admissions,2024-10-07,2024-10-14,1,1259.5,2024-11-11,5
+Autumn 2024 booster (65+),covid_deaths,COVID deaths,2024-10-07,2024-10-21,2,128.2,2025-01-13,14

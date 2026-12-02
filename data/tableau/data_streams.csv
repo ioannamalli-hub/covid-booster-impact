@@ -1,0 +1,11 @@
+data_stream,group,grain,start_date,end_date,days_covered,rows,max_value,avg_value,total
+First doses,Vaccines,daily,2020-12-08,2023-09-27,1023,965,695451.0,45369.86,43781912.0
+Second doses,Vaccines,daily,2020-12-29,2023-09-27,1002,953,520253.0,43827.8,41767891.0
+Booster / 3rd doses (2021-23),Vaccines,daily,2021-09-16,2023-12-13,818,768,850443.0,43274.36,33234708.0
+Autumn 2024 boosters (65+),Vaccines,daily,2024-10-01,2025-01-29,120,121,654275.0,57479.73,6955047.0
+Hospital admissions (2020-23),Outcomes,daily,2020-08-01,2023-12-31,1247,1246,4134.0,803.08,1000642.0
+Hospital admissions (Autumn 2024),Outcomes,daily,2024-09-30,2025-03-31,182,183,525.0,179.73,32891.0
+COVID deaths (2020-23),Outcomes,weekly,2020-03-09,2023-12-25,1386,199,8335.0,976.83,194389.0
+COVID deaths (Autumn 2024),Outcomes,weekly,2024-09-30,2025-03-31,182,27,273.0,126.81,3424.0
+PCR positivity (2020-23),Outcomes,daily,2020-12-01,2023-12-31,1125,1126,32.18,9.01,
+PCR positivity (Autumn 2024),Outcomes,daily,2024-09-30,2025-03-31,182,183,14.66,5.2,

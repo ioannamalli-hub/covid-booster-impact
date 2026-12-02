@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Tableau extracts, recovery/autosave files and backups
+*.hyper
+*.twbr
+*.twbx.bak
+_backup/
+
+# files set aside for deletion
+_to_delete/

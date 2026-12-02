@@ -1,0 +1,8 @@
+date,label,chart_group
+2020-12-08,First doses begin (UK),historic
+2021-04-04,Second doses overtake first doses,historic
+2021-09-16,Booster (3rd dose) rollout begins (UK),historic
+2021-12-18,Peak booster day: 850k jabs in England,historic
+2023-05-05,WHO ends the COVID-19 global emergency,historic
+2024-09-30,Autumn 2024 booster campaign starts (65+),autumn_2024
+2025-01-29,Autumn 2024 campaign ends,autumn_2024

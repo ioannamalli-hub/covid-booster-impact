@@ -1,0 +1,777 @@
+date,area_type,area_code,area_name,metric,metric_name,value
+2020-03-13,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2020-03-20,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,100.0
+2020-03-20,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2020-03-20,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2020-03-20,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1.0
+2020-03-27,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2020-03-27,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,21.0
+2020-03-27,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,62.0
+2020-03-27,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,515.0
+2020-04-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,282.0
+2020-04-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,134.0
+2020-04-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3330.0
+2020-04-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,55.0
+2020-04-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,76.0
+2020-04-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5899.0
+2020-04-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,304.0
+2020-04-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,609.0
+2020-04-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8335.0
+2020-04-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,409.0
+2020-04-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,650.0
+2020-04-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,101.0
+2020-04-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,128.0
+2020-04-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,413.0
+2020-04-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7806.0
+2020-04-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,662.0
+2020-05-01,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,281.0
+2020-05-01,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5748.0
+2020-05-01,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,527.0
+2020-05-01,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,124.0
+2020-05-08,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,84.0
+2020-05-08,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,211.0
+2020-05-08,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,415.0
+2020-05-08,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3716.0
+2020-05-15,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3624.0
+2020-05-15,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,336.0
+2020-05-15,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,180.0
+2020-05-15,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,74.0
+2020-05-22,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,53.0
+2020-05-22,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,230.0
+2020-05-22,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,134.0
+2020-05-22,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2455.0
+2020-05-29,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,131.0
+2020-05-29,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,105.0
+2020-05-29,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1715.0
+2020-05-29,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,49.0
+2020-06-05,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2020-06-05,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,100.0
+2020-06-05,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,89.0
+2020-06-05,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1488.0
+2020-06-12,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,68.0
+2020-06-12,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1057.0
+2020-06-12,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,57.0
+2020-06-12,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,21.0
+2020-06-19,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2020-06-19,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,744.0
+2020-06-19,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,39.0
+2020-06-19,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,49.0
+2020-06-26,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,36.0
+2020-06-26,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2020-06-26,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,574.0
+2020-06-26,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2020-07-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2020-07-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2020-07-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,497.0
+2020-07-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,35.0
+2020-07-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,22.0
+2020-07-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2020-07-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,344.0
+2020-07-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2020-07-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2020-07-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2020-07-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2020-07-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,284.0
+2020-07-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,209.0
+2020-07-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2020-07-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2020-07-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2020-07-31,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1.0
+2020-07-31,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2020-07-31,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,183.0
+2020-07-31,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2020-08-07,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2020-08-07,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2020-08-07,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,128.0
+2020-08-07,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2020-08-14,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2020-08-14,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2020-08-14,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,125.0
+2020-08-14,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2020-08-21,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,126.0
+2020-08-21,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2020-08-21,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2020-08-21,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2020-08-28,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2020-08-28,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2020-08-28,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2020-08-28,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,97.0
+2020-09-04,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2020-09-04,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,74.0
+2020-09-04,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2020-09-04,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2020-09-11,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2020-09-11,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2020-09-11,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1.0
+2020-09-11,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,97.0
+2020-09-18,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,134.0
+2020-09-18,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2020-09-18,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2020-09-18,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2020-09-25,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2020-09-25,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2020-09-25,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,203.0
+2020-09-25,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2020-10-02,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,296.0
+2020-10-02,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2020-10-02,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2020-10-02,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2020-10-09,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2020-10-09,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2020-10-09,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,401.0
+2020-10-09,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,37.0
+2020-10-16,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,76.0
+2020-10-16,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,47.0
+2020-10-16,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,622.0
+2020-10-16,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2020-10-23,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,42.0
+2020-10-23,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,913.0
+2020-10-23,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,65.0
+2020-10-23,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,106.0
+2020-10-30,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,121.0
+2020-10-30,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1258.0
+2020-10-30,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,168.0
+2020-10-30,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,51.0
+2020-11-06,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,82.0
+2020-11-06,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,207.0
+2020-11-06,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1771.0
+2020-11-06,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,166.0
+2020-11-13,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,279.0
+2020-11-13,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2274.0
+2020-11-13,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,190.0
+2020-11-13,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,96.0
+2020-11-20,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,100.0
+2020-11-20,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,246.0
+2020-11-20,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2471.0
+2020-11-20,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,223.0
+2020-11-27,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2820.0
+2020-11-27,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,252.0
+2020-11-27,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,218.0
+2020-11-27,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,81.0
+2020-12-04,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,98.0
+2020-12-04,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,207.0
+2020-12-04,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2623.0
+2020-12-04,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,232.0
+2020-12-11,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2530.0
+2020-12-11,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,226.0
+2020-12-11,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,223.0
+2020-12-11,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,87.0
+2020-12-18,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,82.0
+2020-12-18,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,208.0
+2020-12-18,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,256.0
+2020-12-18,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2729.0
+2020-12-25,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,200.0
+2020-12-25,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,278.0
+2020-12-25,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2631.0
+2020-12-25,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,88.0
+2021-01-01,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,93.0
+2021-01-01,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,183.0
+2021-01-01,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,310.0
+2021-01-01,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2831.0
+2021-01-08,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,392.0
+2021-01-08,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,454.0
+2021-01-08,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5597.0
+2021-01-08,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,145.0
+2021-01-15,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,153.0
+2021-01-15,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6767.0
+2021-01-15,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,373.0
+2021-01-15,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,467.0
+2021-01-22,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7956.0
+2021-01-22,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,447.0
+2021-01-22,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,452.0
+2021-01-22,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,182.0
+2021-01-29,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,137.0
+2021-01-29,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,444.0
+2021-01-29,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,361.0
+2021-01-29,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8063.0
+2021-02-05,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6990.0
+2021-02-05,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,314.0
+2021-02-05,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,377.0
+2021-02-05,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,126.0
+2021-02-12,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,99.0
+2021-02-12,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,216.0
+2021-02-12,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,325.0
+2021-02-12,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5464.0
+2021-02-19,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,179.0
+2021-02-19,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3891.0
+2021-02-19,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,291.0
+2021-02-19,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,78.0
+2021-02-26,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,55.0
+2021-02-26,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,230.0
+2021-02-26,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,138.0
+2021-02-26,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2772.0
+2021-03-05,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,103.0
+2021-03-05,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,142.0
+2021-03-05,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1994.0
+2021-03-05,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2021-03-12,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2021-03-12,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,68.0
+2021-03-12,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,104.0
+2021-03-12,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1428.0
+2021-03-19,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,68.0
+2021-03-19,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,49.0
+2021-03-19,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,912.0
+2021-03-19,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,15.0
+2021-03-26,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2021-03-26,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,687.0
+2021-03-26,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2021-03-26,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,62.0
+2021-04-02,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,15.0
+2021-04-02,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,38.0
+2021-04-02,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,385.0
+2021-04-02,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2021-04-09,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2021-04-09,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2021-04-09,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,34.0
+2021-04-09,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,360.0
+2021-04-16,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2021-04-16,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,346.0
+2021-04-16,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2021-04-16,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2021-04-23,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2021-04-23,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2021-04-23,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,244.0
+2021-04-23,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,23.0
+2021-04-30,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2021-04-30,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,198.0
+2021-04-30,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2021-04-30,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2021-05-07,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2021-05-07,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,124.0
+2021-05-07,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2021-05-07,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2021-05-14,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,145.0
+2021-05-14,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2021-05-14,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2021-05-14,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2021-05-21,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2021-05-21,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2021-05-21,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2021-05-21,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,100.0
+2021-05-28,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2021-05-28,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2021-05-28,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,92.0
+2021-05-28,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2021-06-04,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2021-06-04,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2021-06-04,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,96.0
+2021-06-04,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2021-06-11,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2021-06-11,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,83.0
+2021-06-11,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1.0
+2021-06-11,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2021-06-18,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1.0
+2021-06-18,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2021-06-18,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,102.0
+2021-06-18,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,0.0
+2021-06-25,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,97.0
+2021-06-25,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1.0
+2021-06-25,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2021-06-25,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,2.0
+2021-07-02,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1.0
+2021-07-02,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,22.0
+2021-07-02,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,106.0
+2021-07-02,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2021-07-09,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2021-07-09,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,176.0
+2021-07-09,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,31.0
+2021-07-09,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2021-07-16,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2021-07-16,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2021-07-16,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,213.0
+2021-07-16,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,47.0
+2021-07-23,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,56.0
+2021-07-23,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,308.0
+2021-07-23,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2021-07-23,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2021-07-30,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,18.0
+2021-07-30,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,389.0
+2021-07-30,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2021-07-30,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,46.0
+2021-08-06,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,22.0
+2021-08-06,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,54.0
+2021-08-06,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,502.0
+2021-08-06,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,31.0
+2021-08-13,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2021-08-13,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,550.0
+2021-08-13,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2021-08-13,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2021-08-20,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,18.0
+2021-08-20,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2021-08-20,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,551.0
+2021-08-20,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,43.0
+2021-08-27,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,53.0
+2021-08-27,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,49.0
+2021-08-27,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,649.0
+2021-08-27,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2021-09-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2021-09-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,58.0
+2021-09-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,632.0
+2021-09-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,64.0
+2021-09-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,61.0
+2021-09-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,80.0
+2021-09-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,786.0
+2021-09-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,65.0
+2021-09-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,135.0
+2021-09-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,783.0
+2021-09-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,66.0
+2021-09-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,63.0
+2021-09-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,55.0
+2021-09-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,167.0
+2021-09-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,88.0
+2021-09-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,799.0
+2021-10-01,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,715.0
+2021-10-01,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,64.0
+2021-10-01,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,143.0
+2021-10-01,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,48.0
+2021-10-08,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,28.0
+2021-10-08,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,81.0
+2021-10-08,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,582.0
+2021-10-08,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,131.0
+2021-10-15,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,71.0
+2021-10-15,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,640.0
+2021-10-15,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,141.0
+2021-10-15,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,38.0
+2021-10-22,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,52.0
+2021-10-22,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,81.0
+2021-10-22,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,708.0
+2021-10-22,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,131.0
+2021-10-29,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,81.0
+2021-10-29,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,777.0
+2021-10-29,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,135.0
+2021-10-29,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,50.0
+2021-11-05,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,59.0
+2021-11-05,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,892.0
+2021-11-05,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,140.0
+2021-11-05,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,98.0
+2021-11-12,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,116.0
+2021-11-12,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,943.0
+2021-11-12,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,75.0
+2021-11-12,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,62.0
+2021-11-19,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,42.0
+2021-11-19,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,865.0
+2021-11-19,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,84.0
+2021-11-19,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,96.0
+2021-11-26,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,77.0
+2021-11-26,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,738.0
+2021-11-26,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,98.0
+2021-11-26,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,65.0
+2021-12-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,29.0
+2021-12-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,729.0
+2021-12-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,61.0
+2021-12-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,91.0
+2021-12-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,85.0
+2021-12-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,54.0
+2021-12-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,708.0
+2021-12-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,39.0
+2021-12-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2021-12-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,702.0
+2021-12-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,51.0
+2021-12-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,69.0
+2021-12-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,49.0
+2021-12-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,53.0
+2021-12-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,797.0
+2021-12-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2021-12-31,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2021-12-31,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,557.0
+2021-12-31,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,44.0
+2021-12-31,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2022-01-07,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,857.0
+2022-01-07,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,61.0
+2022-01-07,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,71.0
+2022-01-07,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,29.0
+2022-01-14,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,43.0
+2022-01-14,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,69.0
+2022-01-14,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,136.0
+2022-01-14,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1308.0
+2022-01-21,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,146.0
+2022-01-21,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,102.0
+2022-01-21,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1378.0
+2022-01-21,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,43.0
+2022-01-28,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,38.0
+2022-01-28,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1323.0
+2022-01-28,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,60.0
+2022-01-28,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,122.0
+2022-02-04,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,76.0
+2022-02-04,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,119.0
+2022-02-04,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1162.0
+2022-02-04,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2022-02-11,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-02-11,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-02-11,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1025.0
+2022-02-11,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,80.0
+2022-02-18,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,814.0
+2022-02-18,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,47.0
+2022-02-18,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,76.0
+2022-02-18,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,31.0
+2022-02-25,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2022-02-25,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,80.0
+2022-02-25,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,43.0
+2022-02-25,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,722.0
+2022-03-04,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,48.0
+2022-03-04,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,621.0
+2022-03-04,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,112.0
+2022-03-04,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,34.0
+2022-03-11,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2022-03-11,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-03-11,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,628.0
+2022-03-11,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,118.0
+2022-03-18,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,650.0
+2022-03-18,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,121.0
+2022-03-18,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2022-03-18,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2022-03-25,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2022-03-25,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,193.0
+2022-03-25,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,45.0
+2022-03-25,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,734.0
+2022-04-01,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,172.0
+2022-04-01,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,61.0
+2022-04-01,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,789.0
+2022-04-01,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,38.0
+2022-04-08,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2022-04-08,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,142.0
+2022-04-08,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,903.0
+2022-04-08,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,56.0
+2022-04-15,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,129.0
+2022-04-15,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,51.0
+2022-04-15,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,951.0
+2022-04-15,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2022-04-22,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,22.0
+2022-04-22,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,970.0
+2022-04-22,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,121.0
+2022-04-22,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,70.0
+2022-04-29,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,1056.0
+2022-04-29,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,67.0
+2022-04-29,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,96.0
+2022-04-29,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,28.0
+2022-05-06,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2022-05-06,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,45.0
+2022-05-06,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,88.0
+2022-05-06,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,690.0
+2022-05-13,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,45.0
+2022-05-13,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,674.0
+2022-05-13,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,61.0
+2022-05-13,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2022-05-20,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,15.0
+2022-05-20,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,18.0
+2022-05-20,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,53.0
+2022-05-20,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,528.0
+2022-05-27,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,377.0
+2022-05-27,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,46.0
+2022-05-27,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2022-05-27,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2022-06-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2022-06-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2022-06-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,174.0
+2022-06-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2022-06-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,39.0
+2022-06-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2022-06-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,271.0
+2022-06-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2022-06-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2022-06-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2022-06-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,246.0
+2022-06-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2022-06-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,52.0
+2022-06-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,270.0
+2022-06-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2022-06-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2022-07-01,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2022-07-01,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,309.0
+2022-07-01,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,62.0
+2022-07-01,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2022-07-08,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,82.0
+2022-07-08,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,399.0
+2022-07-08,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,22.0
+2022-07-08,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2022-07-15,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,27.0
+2022-07-15,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,84.0
+2022-07-15,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,542.0
+2022-07-15,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2022-07-22,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,46.0
+2022-07-22,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,697.0
+2022-07-22,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,92.0
+2022-07-22,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,27.0
+2022-07-29,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,22.0
+2022-07-29,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,745.0
+2022-07-29,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,62.0
+2022-07-29,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,91.0
+2022-08-05,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,60.0
+2022-08-05,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,39.0
+2022-08-05,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,682.0
+2022-08-05,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2022-08-12,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2022-08-12,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,67.0
+2022-08-12,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,561.0
+2022-08-12,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2022-08-19,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,29.0
+2022-08-19,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,58.0
+2022-08-19,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,520.0
+2022-08-19,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2022-08-26,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2022-08-26,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2022-08-26,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2022-08-26,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,419.0
+2022-09-02,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2022-09-02,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2022-09-02,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,297.0
+2022-09-02,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2022-09-09,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2022-09-09,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2022-09-09,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-09-09,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,339.0
+2022-09-16,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2022-09-16,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2022-09-16,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,280.0
+2022-09-16,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2022-09-23,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2022-09-23,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2022-09-23,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,217.0
+2022-09-23,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2022-09-30,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,274.0
+2022-09-30,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2022-09-30,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,45.0
+2022-09-30,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2022-10-07,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2022-10-07,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,36.0
+2022-10-07,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,28.0
+2022-10-07,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,372.0
+2022-10-14,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,523.0
+2022-10-14,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-10-14,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,52.0
+2022-10-14,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2022-10-21,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2022-10-21,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,42.0
+2022-10-21,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,647.0
+2022-10-21,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-10-28,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,620.0
+2022-10-28,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,48.0
+2022-10-28,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,29.0
+2022-10-28,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2022-11-04,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2022-11-04,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,46.0
+2022-11-04,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,605.0
+2022-11-04,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,44.0
+2022-11-11,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,478.0
+2022-11-11,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,47.0
+2022-11-11,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-11-11,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,18.0
+2022-11-18,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2022-11-18,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,21.0
+2022-11-18,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-11-18,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,401.0
+2022-11-25,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,15.0
+2022-11-25,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2022-11-25,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,333.0
+2022-11-25,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2022-12-02,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2022-12-02,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2022-12-02,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,299.0
+2022-12-02,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2022-12-09,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,31.0
+2022-12-09,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,295.0
+2022-12-09,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2022-12-09,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2022-12-16,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2022-12-16,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,38.0
+2022-12-16,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,364.0
+2022-12-16,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,26.0
+2022-12-23,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,64.0
+2022-12-23,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,397.0
+2022-12-23,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2022-12-23,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,21.0
+2022-12-30,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,367.0
+2022-12-30,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,67.0
+2022-12-30,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2023-01-06,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,57.0
+2023-01-06,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,679.0
+2023-01-06,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,84.0
+2023-01-06,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2023-01-13,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,36.0
+2023-01-13,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,849.0
+2023-01-13,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,70.0
+2023-01-13,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,102.0
+2023-01-20,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,711.0
+2023-01-20,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,69.0
+2023-01-20,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,85.0
+2023-01-20,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2023-01-27,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,26.0
+2023-01-27,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,545.0
+2023-01-27,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2023-01-27,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,56.0
+2023-02-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,469.0
+2023-02-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2023-02-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,29.0
+2023-02-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2023-02-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-02-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-02-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,432.0
+2023-02-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,36.0
+2023-02-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,48.0
+2023-02-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2023-02-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,401.0
+2023-02-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-02-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2023-02-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2023-02-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,47.0
+2023-02-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,399.0
+2023-03-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-03-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,41.0
+2023-03-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,499.0
+2023-03-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2023-03-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2023-03-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,64.0
+2023-03-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2023-03-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,521.0
+2023-03-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,56.0
+2023-03-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,47.0
+2023-03-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,512.0
+2023-03-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-03-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-03-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,584.0
+2023-03-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,40.0
+2023-03-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,73.0
+2023-03-31,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,35.0
+2023-03-31,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,81.0
+2023-03-31,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,599.0
+2023-03-31,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,15.0
+2023-04-07,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-04-07,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,28.0
+2023-04-07,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,70.0
+2023-04-07,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,484.0
+2023-04-14,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,439.0
+2023-04-14,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,23.0
+2023-04-14,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,73.0
+2023-04-14,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2023-04-21,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2023-04-21,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,508.0
+2023-04-21,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2023-04-21,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,69.0
+2023-04-28,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,23.0
+2023-04-28,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,59.0
+2023-04-28,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,436.0
+2023-04-28,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-05-05,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-05-05,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,286.0
+2023-05-05,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,45.0
+2023-05-05,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2023-05-12,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,26.0
+2023-05-12,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2023-05-12,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,283.0
+2023-05-12,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-05-19,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2023-05-19,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2023-05-19,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2023-05-19,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,304.0
+2023-05-26,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2023-05-26,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,11.0
+2023-05-26,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,251.0
+2023-05-26,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2023-06-02,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-06-02,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-06-02,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,175.0
+2023-06-02,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2023-06-09,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,16.0
+2023-06-09,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,195.0
+2023-06-09,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,15.0
+2023-06-09,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-06-16,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2023-06-16,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,148.0
+2023-06-16,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2023-06-16,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-06-23,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,141.0
+2023-06-23,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2023-06-23,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2023-06-23,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2023-06-30,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2023-06-30,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,122.0
+2023-06-30,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2023-06-30,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2023-07-07,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-07-07,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,91.0
+2023-07-07,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2023-07-07,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,6.0
+2023-07-14,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,0.0
+2023-07-14,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-07-14,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-07-14,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,73.0
+2023-07-21,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2023-07-21,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,61.0
+2023-07-21,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2023-07-21,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2023-07-28,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2023-07-28,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2023-07-28,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2023-07-28,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,55.0
+2023-08-04,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,3.0
+2023-08-04,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2023-08-04,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,65.0
+2023-08-04,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-08-11,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,8.0
+2023-08-11,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2023-08-11,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2023-08-11,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,101.0
+2023-08-18,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2023-08-18,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,115.0
+2023-08-18,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2023-08-18,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,4.0
+2023-08-25,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2023-08-25,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,24.0
+2023-08-25,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,178.0
+2023-08-25,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2023-09-01,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,136.0
+2023-09-01,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,18.0
+2023-09-01,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2023-09-01,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2023-09-08,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-09-08,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,29.0
+2023-09-08,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,197.0
+2023-09-08,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2023-09-15,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,29.0
+2023-09-15,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,229.0
+2023-09-15,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2023-09-15,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-09-22,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2023-09-22,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2023-09-22,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,241.0
+2023-09-22,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-09-29,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,25.0
+2023-09-29,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2023-09-29,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,33.0
+2023-09-29,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,203.0
+2023-10-06,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,21.0
+2023-10-06,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2023-10-06,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,36.0
+2023-10-06,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,233.0
+2023-10-13,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,318.0
+2023-10-13,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,45.0
+2023-10-13,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2023-10-13,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2023-10-20,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,10.0
+2023-10-20,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2023-10-20,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,287.0
+2023-10-20,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,30.0
+2023-10-27,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-10-27,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,297.0
+2023-10-27,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,17.0
+2023-10-27,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,38.0
+2023-11-03,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,309.0
+2023-11-03,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,21.0
+2023-11-03,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,32.0
+2023-11-03,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,9.0
+2023-11-10,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,291.0
+2023-11-10,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,19.0
+2023-11-10,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,14.0
+2023-11-10,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,45.0
+2023-11-17,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,28.0
+2023-11-17,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2023-11-17,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,20.0
+2023-11-17,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,239.0
+2023-11-24,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,162.0
+2023-11-24,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,12.0
+2023-11-24,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,7.0
+2023-11-24,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,36.0
+2023-12-01,nation,N92000002,Northern Ireland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,5.0
+2023-12-01,nation,W92000004,Wales,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,13.0
+2023-12-01,nation,E92000001,England,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,163.0
+2023-12-01,nation,S92000003,Scotland,newWeeklyNsoDeathsByRegDate,New weekly national statistics office deaths by registration date,34.0

@@ -1,0 +1,1278 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1116.2056                               -->
+<workbook original-version='18.1' source-build='2026.3.1 (20263.26.1116.2056)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <CustomReferenceLineTooltips />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption="Weekly (England)" inline='true' name='federated.9f4l7axyoeyzgchnyg0db96emmbo' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="weekly_england" name='textscan.z3w7bh8mnhpchi9xf3r2lu7283ze'>
+            <connection class='textscan' directory='/Users/ioannamalli/Desktop/covid-booster-impact/data/tableau' filename='weekly_england.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.z3w7bh8mnhpchi9xf3r2lu7283ze' name='weekly_england.csv' table='[weekly_england#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+              <column datatype='date' name="week_start" ordinal='0' />
+              <column datatype='real' name="first_doses" ordinal='1' />
+              <column datatype='real' name="second_doses" ordinal='2' />
+              <column datatype='real' name="booster_doses_historic" ordinal='3' />
+              <column datatype='real' name="autumn24_doses_65plus" ordinal='4' />
+              <column datatype='real' name="hospital_admissions" ordinal='5' />
+              <column datatype='real' name="cases" ordinal='6' />
+              <column datatype='real' name="pcr_tests" ordinal='7' />
+              <column datatype='real' name="positivity_7day_ukhsa" ordinal='8' />
+              <column datatype='real' name="positivity_weekly_calc" ordinal='9' />
+              <column datatype='real' name="covid_deaths" ordinal='10' />
+              <column datatype='string' name="period" ordinal='11' />
+              <column datatype='boolean' name="autumn_2024_window" ordinal='12' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption="Week Start" datatype='date' name='[week_start]' role='dimension' type='ordinal' />
+      <column caption="First Doses" datatype='real' name='[first_doses]' role='measure' type='quantitative' />
+      <column caption="Second Doses" datatype='real' name='[second_doses]' role='measure' type='quantitative' />
+      <column caption="Booster Doses Historic" datatype='real' name='[booster_doses_historic]' role='measure' type='quantitative' />
+      <column caption="Autumn24 Doses 65+" datatype='real' name='[autumn24_doses_65plus]' role='measure' type='quantitative' />
+      <column caption="Hospital Admissions" datatype='real' name='[hospital_admissions]' role='measure' type='quantitative' />
+      <column caption="Cases" datatype='real' name='[cases]' role='measure' type='quantitative' />
+      <column caption="PCR Tests" datatype='real' name='[pcr_tests]' role='measure' type='quantitative' />
+      <column caption="Positivity 7day UKHSA" datatype='real' name='[positivity_7day_ukhsa]' role='measure' type='quantitative' />
+      <column caption="Positivity Weekly Calc" datatype='real' name='[positivity_weekly_calc]' role='measure' type='quantitative' />
+      <column caption="COVID Deaths" datatype='real' name='[covid_deaths]' role='measure' type='quantitative' />
+      <column caption="Period" datatype='string' name='[period]' role='dimension' type='nominal' />
+      <column caption="Autumn 2024 Window" datatype='boolean' name='[autumn_2024_window]' role='dimension' type='nominal' />
+    </datasource>
+    <datasource caption="Monthly 2020-23 (England)" inline='true' name='federated.1bvpwo87tkrvsxe9jr8rjaw989j6' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="monthly_england" name='textscan.yv6ptb60cnnnnj2jq6ag1mjlpuqi'>
+            <connection class='textscan' directory='/Users/ioannamalli/Desktop/covid-booster-impact/data/tableau' filename='monthly_england.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.yv6ptb60cnnnnj2jq6ag1mjlpuqi' name='monthly_england.csv' table='[monthly_england#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+              <column datatype='date' name="month" ordinal='0' />
+              <column datatype='real' name="first_doses" ordinal='1' />
+              <column datatype='real' name="second_doses" ordinal='2' />
+              <column datatype='real' name="booster_doses_historic" ordinal='3' />
+              <column datatype='real' name="hospital_admissions" ordinal='4' />
+              <column datatype='real' name="cases" ordinal='5' />
+              <column datatype='real' name="pcr_tests" ordinal='6' />
+              <column datatype='real' name="covid_deaths" ordinal='7' />
+              <column datatype='real' name="positivity_ukhsa" ordinal='8' />
+              <column datatype='real' name="positivity_monthly_calc" ordinal='9' />
+              <column datatype='string' name="test_volume_flag" ordinal='10' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption="Month" datatype='date' name='[month]' role='dimension' type='ordinal' />
+      <column caption="First Doses" datatype='real' name='[first_doses]' role='measure' type='quantitative' />
+      <column caption="Second Doses" datatype='real' name='[second_doses]' role='measure' type='quantitative' />
+      <column caption="Booster Doses Historic" datatype='real' name='[booster_doses_historic]' role='measure' type='quantitative' />
+      <column caption="Hospital Admissions" datatype='real' name='[hospital_admissions]' role='measure' type='quantitative' />
+      <column caption="Cases" datatype='real' name='[cases]' role='measure' type='quantitative' />
+      <column caption="PCR Tests" datatype='real' name='[pcr_tests]' role='measure' type='quantitative' />
+      <column caption="COVID Deaths" datatype='real' name='[covid_deaths]' role='measure' type='quantitative' />
+      <column caption="Positivity UKHSA" datatype='real' name='[positivity_ukhsa]' role='measure' type='quantitative' />
+      <column caption="Positivity Monthly Calc" datatype='real' name='[positivity_monthly_calc]' role='measure' type='quantitative' />
+      <column caption="Test Volume Flag" datatype='string' name='[test_volume_flag]' role='dimension' type='nominal' />
+      <column-instance column='[test_volume_flag]' derivation='None' name='[none:test_volume_flag:nk]' pivot='key' type='nominal' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:test_volume_flag:nk]' type='palette'>
+            <map to='#e15759'>
+              <bucket>&quot;Low test volume: may be inflated&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;OK&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+    </datasource>
+    <datasource caption="Monthly doses by type" inline='true' name='federated.uxjzo2le6jp0u9oaw7wx74uqejt6' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="monthly_doses" name='textscan.310vvhpjqhvoj5l6eglqwdahvtoq'>
+            <connection class='textscan' directory='/Users/ioannamalli/Desktop/covid-booster-impact/data/tableau' filename='monthly_doses.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.310vvhpjqhvoj5l6eglqwdahvtoq' name='monthly_doses.csv' table='[monthly_doses#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+              <column datatype='date' name="month" ordinal='0' />
+              <column datatype='string' name="dose_type" ordinal='1' />
+              <column datatype='real' name="doses" ordinal='2' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption="Month" datatype='date' name='[month]' role='dimension' type='ordinal' />
+      <column caption="Dose Type" datatype='string' name='[dose_type]' role='dimension' type='nominal' />
+      <column caption="Doses" datatype='real' name='[doses]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="Lag 2021 vs 2024" inline='true' name='federated.rmdz91s9rumr3dwb839jgzzw0dfs' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="lag_long" name='textscan.fg7158xfqhvx7bi83thwqqh5autq'>
+            <connection class='textscan' directory='/Users/ioannamalli/Desktop/covid-booster-impact/data/tableau' filename='lag_long.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fg7158xfqhvx7bi83thwqqh5autq' name='lag_long.csv' table='[lag_long#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+              <column datatype='string' name="campaign" ordinal='0' />
+              <column datatype='date' name="week_start" ordinal='1' />
+              <column datatype='integer' name="weeks_since_peak_uptake" ordinal='2' />
+              <column datatype='string' name="series" ordinal='3' />
+              <column datatype='real' name="pct_of_campaign_max" ordinal='4' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption="Campaign" datatype='string' name='[campaign]' role='dimension' type='nominal' />
+      <column caption="Week Start" datatype='date' name='[week_start]' role='dimension' type='ordinal' />
+      <column caption="Weeks Since Peak Uptake" datatype='integer' name='[weeks_since_peak_uptake]' role='dimension' type='quantitative' />
+      <column caption="Series" datatype='string' name='[series]' role='dimension' type='nominal' />
+      <column caption="Pct Of Campaign Max" datatype='real' name='[pct_of_campaign_max]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="Lag summary" inline='true' name='federated.caatt1ckx8vwiijpqb544lmpg0rj' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="lag_summary" name='textscan.hrrpd079iynnc6hu5szadtibnwjr'>
+            <connection class='textscan' directory='/Users/ioannamalli/Desktop/covid-booster-impact/data/tableau' filename='lag_summary.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.hrrpd079iynnc6hu5szadtibnwjr' name='lag_summary.csv' table='[lag_summary#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+              <column datatype='string' name="campaign" ordinal='0' />
+              <column datatype='string' name="outcome" ordinal='1' />
+              <column datatype='string' name="outcome_label" ordinal='2' />
+              <column datatype='date' name="peak_uptake_week" ordinal='3' />
+              <column datatype='date' name="outcome_peak_week" ordinal='4' />
+              <column datatype='integer' name="lag_weeks" ordinal='5' />
+              <column datatype='real' name="window_average" ordinal='6' />
+              <column datatype='date' name="settled_below_average_from" ordinal='7' />
+              <column datatype='integer' name="weeks_until_settled" ordinal='8' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption="Campaign" datatype='string' name='[campaign]' role='dimension' type='nominal' />
+      <column caption="Outcome" datatype='string' name='[outcome]' role='dimension' type='nominal' />
+      <column caption="Outcome Label" datatype='string' name='[outcome_label]' role='dimension' type='nominal' />
+      <column caption="Peak Uptake Week" datatype='date' name='[peak_uptake_week]' role='dimension' type='ordinal' />
+      <column caption="Outcome Peak Week" datatype='date' name='[outcome_peak_week]' role='dimension' type='ordinal' />
+      <column caption="Lag Weeks" datatype='integer' name='[lag_weeks]' role='measure' type='quantitative' />
+      <column caption="Window Average" datatype='real' name='[window_average]' role='measure' type='quantitative' />
+      <column caption="Settled Below Average From" datatype='date' name='[settled_below_average_from]' role='dimension' type='ordinal' />
+      <column caption="Weeks Until Settled" datatype='integer' name='[weeks_until_settled]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="Data streams" inline='true' name='federated.saieiainj5jg9dn9jheunxiu05pk' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="data_streams" name='textscan.u9mot8ntuk3x1clihmdvti8n4603'>
+            <connection class='textscan' directory='/Users/ioannamalli/Desktop/covid-booster-impact/data/tableau' filename='data_streams.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.u9mot8ntuk3x1clihmdvti8n4603' name='data_streams.csv' table='[data_streams#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+              <column datatype='string' name="data_stream" ordinal='0' />
+              <column datatype='string' name="group" ordinal='1' />
+              <column datatype='string' name="grain" ordinal='2' />
+              <column datatype='date' name="start_date" ordinal='3' />
+              <column datatype='date' name="end_date" ordinal='4' />
+              <column datatype='integer' name="days_covered" ordinal='5' />
+              <column datatype='integer' name="rows" ordinal='6' />
+              <column datatype='real' name="max_value" ordinal='7' />
+              <column datatype='real' name="avg_value" ordinal='8' />
+              <column datatype='real' name="total" ordinal='9' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption="Data Stream" datatype='string' name='[data_stream]' role='dimension' type='nominal' />
+      <column caption="Group" datatype='string' name='[group]' role='dimension' type='nominal' />
+      <column caption="Grain" datatype='string' name='[grain]' role='dimension' type='nominal' />
+      <column caption="Start Date" datatype='date' name='[start_date]' role='dimension' type='ordinal' />
+      <column caption="End Date" datatype='date' name='[end_date]' role='dimension' type='ordinal' />
+      <column caption="Days Covered" datatype='integer' name='[days_covered]' role='measure' type='quantitative' />
+      <column caption="Rows" datatype='integer' name='[rows]' role='measure' type='quantitative' />
+      <column caption="Max Value" datatype='real' name='[max_value]' role='measure' type='quantitative' />
+      <column caption="Avg Value" datatype='real' name='[avg_value]' role='measure' type='quantitative' />
+      <column caption="Total" datatype='real' name='[total]' role='measure' type='quantitative' />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="2024 booster jabs">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>Booster jabs a week, adults 65+</run>
+            <run fontcolor='#52514e' fontsize='10'>Æ&#10;Peak: week of 7 Oct 2024, 1.7M jabs</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Weekly (England)" name='federated.9f4l7axyoeyzgchnyg0db96emmbo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.9f4l7axyoeyzgchnyg0db96emmbo'>
+            <column caption="Autumn24 Doses 65+" datatype='real' name='[autumn24_doses_65plus]' role='measure' type='quantitative' />
+            <column caption="Autumn 2024 Window" datatype='boolean' name='[autumn_2024_window]' role='dimension' type='nominal' />
+            <column caption="Week Start" datatype='date' name='[week_start]' role='dimension' type='ordinal' />
+            <column-instance column='[autumn24_doses_65plus]' derivation='Sum' name='[sum:autumn24_doses_65plus:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[week_start]' derivation='Day-Trunc' name='[tdy:week_start:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[autumn_2024_window]' derivation='None' name='[none:autumn_2024_window:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]'>
+            <groupfilter function='member' level='[none:autumn_2024_window:nk]' member="true" user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:autumn24_doses_65plus:qk]' scope='rows' value="Booster jabs (65+)" />
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:autumn24_doses_65plus:qk]</rows>
+        <cols>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]</cols>
+      </table>
+      <simple-id uuid='{1DC52E85-A241-A6F0-9C2A-B4E5F627D9B9}' />
+    </worksheet>
+    <worksheet name="2024 hospital admissions">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>Hospital admissions a week</run>
+            <run fontcolor='#52514e' fontsize='10'>Æ&#10;Peaked 1 week after peak jabs, below average from week 5</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Weekly (England)" name='federated.9f4l7axyoeyzgchnyg0db96emmbo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.9f4l7axyoeyzgchnyg0db96emmbo'>
+            <column caption="Autumn 2024 Window" datatype='boolean' name='[autumn_2024_window]' role='dimension' type='nominal' />
+            <column caption="Hospital Admissions" datatype='real' name='[hospital_admissions]' role='measure' type='quantitative' />
+            <column caption="Week Start" datatype='date' name='[week_start]' role='dimension' type='ordinal' />
+            <column-instance column='[hospital_admissions]' derivation='Sum' name='[sum:hospital_admissions:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[week_start]' derivation='Day-Trunc' name='[tdy:week_start:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[autumn_2024_window]' derivation='None' name='[none:autumn_2024_window:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]'>
+            <groupfilter function='member' level='[none:autumn_2024_window:nk]' member="true" user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:hospital_admissions:qk]' scope='rows' value="Admissions" />
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+              <reference-line axis-column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:hospital_admissions:qk]' enable-instant-analytics='true' formula='average' id='refline0' label="Average" label-type='custom' probability='95' scope='per-table' value-column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:hospital_admissions:qk]' z-order='1' />
+          </pane>
+        </panes>
+        <rows>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:hospital_admissions:qk]</rows>
+        <cols>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]</cols>
+      </table>
+      <simple-id uuid='{5247196F-D314-3F98-C7A8-1992657D244E}' />
+    </worksheet>
+    <worksheet name="2024 COVID deaths">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>COVID deaths a week</run>
+            <run fontcolor='#52514e' fontsize='10'>Æ&#10;Peaked 2 weeks after peak jabs</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Weekly (England)" name='federated.9f4l7axyoeyzgchnyg0db96emmbo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.9f4l7axyoeyzgchnyg0db96emmbo'>
+            <column caption="Autumn 2024 Window" datatype='boolean' name='[autumn_2024_window]' role='dimension' type='nominal' />
+            <column caption="COVID Deaths" datatype='real' name='[covid_deaths]' role='measure' type='quantitative' />
+            <column caption="Week Start" datatype='date' name='[week_start]' role='dimension' type='ordinal' />
+            <column-instance column='[covid_deaths]' derivation='Sum' name='[sum:covid_deaths:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[week_start]' derivation='Day-Trunc' name='[tdy:week_start:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[autumn_2024_window]' derivation='None' name='[none:autumn_2024_window:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]'>
+            <groupfilter function='member' level='[none:autumn_2024_window:nk]' member="true" user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:covid_deaths:qk]' scope='rows' value="Deaths" />
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+              <reference-line axis-column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:covid_deaths:qk]' enable-instant-analytics='true' formula='average' id='refline0' label="Average" label-type='custom' probability='95' scope='per-table' value-column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:covid_deaths:qk]' z-order='1' />
+          </pane>
+        </panes>
+        <rows>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[sum:covid_deaths:qk]</rows>
+        <cols>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]</cols>
+      </table>
+      <simple-id uuid='{1E927A3A-D1A6-83BF-20D2-28F37363D6F3}' />
+    </worksheet>
+    <worksheet name="2024 PCR positivity">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>PCR positivity (7-day, %)</run>
+            <run fontcolor='#52514e' fontsize='10'>Æ&#10;Peaked the same week as the jabs, 14% down to 2% by January</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Weekly (England)" name='federated.9f4l7axyoeyzgchnyg0db96emmbo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.9f4l7axyoeyzgchnyg0db96emmbo'>
+            <column caption="Autumn 2024 Window" datatype='boolean' name='[autumn_2024_window]' role='dimension' type='nominal' />
+            <column caption="Positivity 7day UKHSA" datatype='real' name='[positivity_7day_ukhsa]' role='measure' type='quantitative' />
+            <column caption="Week Start" datatype='date' name='[week_start]' role='dimension' type='ordinal' />
+            <column-instance column='[positivity_7day_ukhsa]' derivation='Avg' name='[avg:positivity_7day_ukhsa:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[week_start]' derivation='Day-Trunc' name='[tdy:week_start:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[autumn_2024_window]' derivation='None' name='[none:autumn_2024_window:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]'>
+            <groupfilter function='member' level='[none:autumn_2024_window:nk]' member="true" user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[none:autumn_2024_window:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[avg:positivity_7day_ukhsa:qk]' scope='rows' value="Positivity (%)" />
+            <format attr='title' class='0' field='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+              <reference-line axis-column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[avg:positivity_7day_ukhsa:qk]' enable-instant-analytics='true' formula='average' id='refline0' label="Average" label-type='custom' probability='95' scope='per-table' value-column='[federated.9f4l7axyoeyzgchnyg0db96emmbo].[avg:positivity_7day_ukhsa:qk]' z-order='1' />
+          </pane>
+        </panes>
+        <rows>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[avg:positivity_7day_ukhsa:qk]</rows>
+        <cols>[federated.9f4l7axyoeyzgchnyg0db96emmbo].[tdy:week_start:qk]</cols>
+      </table>
+      <simple-id uuid='{CB52606D-E9D7-C086-2C42-B0D359826504}' />
+    </worksheet>
+    <worksheet name="Lag KPIs">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>Weeks from peak jabs to peak outcome</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Lag summary" name='federated.caatt1ckx8vwiijpqb544lmpg0rj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.caatt1ckx8vwiijpqb544lmpg0rj'>
+            <column caption="Campaign" datatype='string' name='[campaign]' role='dimension' type='nominal' />
+            <column caption="Lag Weeks" datatype='integer' name='[lag_weeks]' role='measure' type='quantitative' />
+            <column caption="Outcome Label" datatype='string' name='[outcome_label]' role='dimension' type='nominal' />
+            <column-instance column='[campaign]' derivation='None' name='[none:campaign:nk]' pivot='key' type='nominal' />
+            <column-instance column='[outcome_label]' derivation='None' name='[none:outcome_label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[lag_weeks]' derivation='Sum' name='[sum:lag_weeks:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+              <encodings>
+                <text column='[federated.caatt1ckx8vwiijpqb544lmpg0rj].[sum:lag_weeks:qk]' />
+              </encodings>
+              <customized-label>
+                <formatted-text>
+                  <run bold='true' fontsize='28'>&lt;[federated.caatt1ckx8vwiijpqb544lmpg0rj].[sum:lag_weeks:qk]&gt;</run>
+                  <run fontsize='12'> weeks</run>
+                </formatted-text>
+              </customized-label>
+          </pane>
+        </panes>
+        <rows>[federated.caatt1ckx8vwiijpqb544lmpg0rj].[none:campaign:nk]</rows>
+        <cols>[federated.caatt1ckx8vwiijpqb544lmpg0rj].[none:outcome_label:nk]</cols>
+      </table>
+      <simple-id uuid='{A594D258-A0B3-526C-1D02-7C41D663663B}' />
+    </worksheet>
+    <worksheet name="Doses by month">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>Vaccine doses a month, England</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly doses by type" name='federated.uxjzo2le6jp0u9oaw7wx74uqejt6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.uxjzo2le6jp0u9oaw7wx74uqejt6'>
+            <column caption="Dose Type" datatype='string' name='[dose_type]' role='dimension' type='nominal' />
+            <column caption="Doses" datatype='real' name='[doses]' role='measure' type='quantitative' />
+            <column caption="Month" datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column-instance column='[doses]' derivation='Sum' name='[sum:doses:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='Month-Trunc' name='[tmn:month:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[dose_type]' derivation='None' name='[none:dose_type:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[sum:doses:qk]' scope='rows' value="Doses" />
+            <format attr='title' class='0' field='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+              <encodings>
+                <color column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[none:dose_type:nk]' />
+              </encodings>
+              <reference-line axis-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline0' label="1st doses" label-type='custom' scope='per-table' value='#2020-12-08 00:00:00#' value-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' z-order='1' />
+              <reference-line axis-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline1' label="2nd doses" label-type='custom' scope='per-table' value='#2021-04-04 00:00:00#' value-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' z-order='2' />
+              <reference-line axis-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline2' label="Boosters" label-type='custom' scope='per-table' value='#2021-09-16 00:00:00#' value-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' z-order='3' />
+              <reference-line axis-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline3' label="WHO: emergency over" label-type='custom' scope='per-table' value='#2023-05-05 00:00:00#' value-column='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]' z-order='4' />
+          </pane>
+        </panes>
+        <rows>[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[sum:doses:qk]</rows>
+        <cols>[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[tmn:month:qk]</cols>
+      </table>
+      <simple-id uuid='{97707094-1A89-9342-56AD-B8E29555E140}' />
+    </worksheet>
+    <worksheet name="Admissions by month">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>Hospital admissions a month</run>
+            <run fontcolor='#52514e' fontsize='10'>Æ&#10;102K in Jan 2021, 2.5K by May. Omicron pushed it back to 54K in Jan 2022</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly 2020-23 (England)" name='federated.1bvpwo87tkrvsxe9jr8rjaw989j6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bvpwo87tkrvsxe9jr8rjaw989j6'>
+            <column caption="Hospital Admissions" datatype='real' name='[hospital_admissions]' role='measure' type='quantitative' />
+            <column caption="Month" datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column-instance column='[hospital_admissions]' derivation='Sum' name='[sum:hospital_admissions:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='Month-Trunc' name='[tmn:month:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[sum:hospital_admissions:qk]' scope='rows' value="Admissions" />
+            <format attr='title' class='0' field='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline0' label="1st doses" label-type='custom' scope='per-table' value='#2020-12-08 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='1' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline1' label="2nd doses" label-type='custom' scope='per-table' value='#2021-04-04 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='2' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline2' label="Boosters" label-type='custom' scope='per-table' value='#2021-09-16 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='3' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline3' label="WHO: emergency over" label-type='custom' scope='per-table' value='#2023-05-05 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='4' />
+          </pane>
+        </panes>
+        <rows>[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[sum:hospital_admissions:qk]</rows>
+        <cols>[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]</cols>
+      </table>
+      <simple-id uuid='{42C7083F-0253-F5F8-A4E1-C35104C805D1}' />
+    </worksheet>
+    <worksheet name="Deaths by month">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>COVID deaths a month</run>
+            <run fontcolor='#52514e' fontsize='10'>Æ&#10;31K in Jan 2021, under 500 by May. Omicron peak 4.9K: 6x lower</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly 2020-23 (England)" name='federated.1bvpwo87tkrvsxe9jr8rjaw989j6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bvpwo87tkrvsxe9jr8rjaw989j6'>
+            <column caption="COVID Deaths" datatype='real' name='[covid_deaths]' role='measure' type='quantitative' />
+            <column caption="Month" datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column-instance column='[covid_deaths]' derivation='Sum' name='[sum:covid_deaths:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='Month-Trunc' name='[tmn:month:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[sum:covid_deaths:qk]' scope='rows' value="Deaths" />
+            <format attr='title' class='0' field='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline0' label="1st doses" label-type='custom' scope='per-table' value='#2020-12-08 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='1' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline1' label="2nd doses" label-type='custom' scope='per-table' value='#2021-04-04 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='2' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline2' label="Boosters" label-type='custom' scope='per-table' value='#2021-09-16 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='3' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline3' label="WHO: emergency over" label-type='custom' scope='per-table' value='#2023-05-05 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='4' />
+          </pane>
+        </panes>
+        <rows>[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[sum:covid_deaths:qk]</rows>
+        <cols>[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]</cols>
+      </table>
+      <simple-id uuid='{BAB508C6-DEA7-A426-D6A2-16BC145BDE8D}' />
+    </worksheet>
+    <worksheet name="Positivity by month">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>PCR positivity (%), red = few tests, may be inflated</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Monthly 2020-23 (England)" name='federated.1bvpwo87tkrvsxe9jr8rjaw989j6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bvpwo87tkrvsxe9jr8rjaw989j6'>
+            <column caption="Month" datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column caption="Positivity UKHSA" datatype='real' name='[positivity_ukhsa]' role='measure' type='quantitative' />
+            <column caption="Test Volume Flag" datatype='string' name='[test_volume_flag]' role='dimension' type='nominal' />
+            <column-instance column='[positivity_ukhsa]' derivation='Avg' name='[avg:positivity_ukhsa:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='Month-Trunc' name='[tmn:month:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[test_volume_flag]' derivation='None' name='[none:test_volume_flag:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[avg:positivity_ukhsa:qk]' scope='rows' value="Positivity (%)" />
+            <format attr='title' class='0' field='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' scope='cols' value="" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+              <encodings>
+                <color column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[none:test_volume_flag:nk]' />
+              </encodings>
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline0' label="1st doses" label-type='custom' scope='per-table' value='#2020-12-08 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='1' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline1' label="2nd doses" label-type='custom' scope='per-table' value='#2021-04-04 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='2' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline2' label="Boosters" label-type='custom' scope='per-table' value='#2021-09-16 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='3' />
+              <reference-line axis-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' enable-instant-analytics='true' formula='constant' id='refline3' label="WHO: emergency over" label-type='custom' scope='per-table' value='#2023-05-05 00:00:00#' value-column='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]' z-order='4' />
+          </pane>
+        </panes>
+        <rows>[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[avg:positivity_ukhsa:qk]</rows>
+        <cols>[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[tmn:month:qk]</cols>
+      </table>
+      <simple-id uuid='{E1D93507-BB44-376C-AFE6-2DFC4FAAFAE1}' />
+    </worksheet>
+    <worksheet name="Lag 2021">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>2021 booster (all adults)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Lag 2021 vs 2024" name='federated.rmdz91s9rumr3dwb839jgzzw0dfs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.rmdz91s9rumr3dwb839jgzzw0dfs'>
+            <column caption="Campaign" datatype='string' name='[campaign]' role='dimension' type='nominal' />
+            <column caption="Pct Of Campaign Max" datatype='real' name='[pct_of_campaign_max]' role='measure' type='quantitative' />
+            <column caption="Series" datatype='string' name='[series]' role='dimension' type='nominal' />
+            <column caption="Weeks Since Peak Uptake" datatype='integer' name='[weeks_since_peak_uptake]' role='dimension' type='quantitative' />
+            <column-instance column='[pct_of_campaign_max]' derivation='Avg' name='[avg:pct_of_campaign_max:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[weeks_since_peak_uptake]' derivation='None' name='[none:weeks_since_peak_uptake:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[series]' derivation='None' name='[none:series:nk]' pivot='key' type='nominal' />
+            <column-instance column='[campaign]' derivation='None' name='[none:campaign:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:campaign:nk]'>
+            <groupfilter function='member' level='[none:campaign:nk]' member='"2021 booster (all adults)"' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:campaign:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[avg:pct_of_campaign_max:qk]' scope='rows' value="% of the campaign's own max" />
+            <format attr='title' class='0' field='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:weeks_since_peak_uptake:qk]' scope='cols' value="Weeks since peak booster uptake" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+              <encodings>
+                <color column='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:series:nk]' />
+              </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[avg:pct_of_campaign_max:qk]</rows>
+        <cols>[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:weeks_since_peak_uptake:qk]</cols>
+      </table>
+      <simple-id uuid='{4A4BF02F-D20F-D881-A9D3-06DEC3832ACA}' />
+    </worksheet>
+    <worksheet name="Lag 2024">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>Autumn 2024 booster (65+)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Lag 2021 vs 2024" name='federated.rmdz91s9rumr3dwb839jgzzw0dfs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.rmdz91s9rumr3dwb839jgzzw0dfs'>
+            <column caption="Campaign" datatype='string' name='[campaign]' role='dimension' type='nominal' />
+            <column caption="Pct Of Campaign Max" datatype='real' name='[pct_of_campaign_max]' role='measure' type='quantitative' />
+            <column caption="Series" datatype='string' name='[series]' role='dimension' type='nominal' />
+            <column caption="Weeks Since Peak Uptake" datatype='integer' name='[weeks_since_peak_uptake]' role='dimension' type='quantitative' />
+            <column-instance column='[pct_of_campaign_max]' derivation='Avg' name='[avg:pct_of_campaign_max:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[weeks_since_peak_uptake]' derivation='None' name='[none:weeks_since_peak_uptake:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[series]' derivation='None' name='[none:series:nk]' pivot='key' type='nominal' />
+            <column-instance column='[campaign]' derivation='None' name='[none:campaign:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:campaign:nk]'>
+            <groupfilter function='member' level='[none:campaign:nk]' member='"Autumn 2024 booster (65+)"' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:campaign:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[avg:pct_of_campaign_max:qk]' scope='rows' value="% of the campaign's own max" />
+            <format attr='title' class='0' field='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:weeks_since_peak_uptake:qk]' scope='cols' value="Weeks since peak booster uptake" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+              <encodings>
+                <color column='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:series:nk]' />
+              </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[avg:pct_of_campaign_max:qk]</rows>
+        <cols>[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:weeks_since_peak_uptake:qk]</cols>
+      </table>
+      <simple-id uuid='{012B4805-F7B7-C4F8-22E5-F0205120F1CC}' />
+    </worksheet>
+    <worksheet name="Data streams">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>Days covered by each data stream</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Data streams" name='federated.saieiainj5jg9dn9jheunxiu05pk' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saieiainj5jg9dn9jheunxiu05pk'>
+            <column caption="Data Stream" datatype='string' name='[data_stream]' role='dimension' type='nominal' />
+            <column caption="Days Covered" datatype='integer' name='[days_covered]' role='measure' type='quantitative' />
+            <column caption="Group" datatype='string' name='[group]' role='dimension' type='nominal' />
+            <column-instance column='[data_stream]' derivation='None' name='[none:data_stream:nk]' pivot='key' type='nominal' />
+            <column-instance column='[days_covered]' derivation='Sum' name='[sum:days_covered:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[group]' derivation='None' name='[none:group:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.saieiainj5jg9dn9jheunxiu05pk].[sum:days_covered:qk]' scope='cols' value="Days covered" />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+              <encodings>
+                <color column='[federated.saieiainj5jg9dn9jheunxiu05pk].[none:group:nk]' />
+              </encodings>
+              <style>
+                <style-rule element='mark'>
+                  <format attr='mark-labels-show' value='true' />
+                </style-rule>
+              </style>
+          </pane>
+        </panes>
+        <rows>[federated.saieiainj5jg9dn9jheunxiu05pk].[none:data_stream:nk]</rows>
+        <cols>[federated.saieiainj5jg9dn9jheunxiu05pk].[sum:days_covered:qk]</cols>
+      </table>
+      <simple-id uuid='{ED43160D-E876-E984-8429-52727414FACA}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name="1. Autumn 2024 booster">
+      <style />
+      <size maxheight='900' maxwidth='1200' minheight='900' minwidth='1200' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='6000' id='2' type-v2='text' w='98400' x='800' y='800'>
+            <formatted-text>
+              <run bold='true' fontsize='18'>Autumn 2024 booster (65+): admissions peaked 1 week after peak jabs, deaths 2 weeks after</run>
+            </formatted-text>
+          </zone>
+          <zone h='23000' id='3' name="2024 booster jabs" w='74000' x='800' y='7000' />
+          <zone h='23000' id='4' name="Lag KPIs" w='24000' x='75200' y='7000' />
+          <zone h='23000' id='5' name="2024 hospital admissions" w='98400' x='800' y='30200' />
+          <zone h='23000' id='6' name="2024 COVID deaths" w='98400' x='800' y='53400' />
+          <zone h='22600' id='7' name="2024 PCR positivity" w='98400' x='800' y='76600' />
+        </zone>
+      </zones>
+      <simple-id uuid='{9068422E-B96E-AAA4-1230-6257E7127111}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name="2. Vaccines 2020-23">
+      <style />
+      <size maxheight='900' maxwidth='1200' minheight='900' minwidth='1200' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='6000' id='2' type-v2='text' w='98400' x='800' y='800'>
+            <formatted-text>
+              <run bold='true' fontsize='18'>2020-23: after 1st and 2nd doses, deaths fell from 31K to under 500 a month. Boosters met Omicron</run>
+            </formatted-text>
+          </zone>
+          <zone h='23000' id='3' name="Doses by month" w='86000' x='800' y='7000' />
+          <zone h='12000' id='4' name="Doses by month" pane-specification-id='0' param='[federated.uxjzo2le6jp0u9oaw7wx74uqejt6].[none:dose_type:nk]' type-v2='color' w='12000' x='87200' y='7000' />
+          <zone h='23000' id='5' name="Admissions by month" w='98400' x='800' y='30200' />
+          <zone h='23000' id='6' name="Deaths by month" w='98400' x='800' y='53400' />
+          <zone h='22600' id='7' name="Positivity by month" w='86000' x='800' y='76600' />
+          <zone h='12000' id='8' name="Positivity by month" pane-specification-id='0' param='[federated.1bvpwo87tkrvsxe9jr8rjaw989j6].[none:test_volume_flag:nk]' type-v2='color' w='12000' x='87200' y='76600' />
+        </zone>
+      </zones>
+      <simple-id uuid='{56A21479-0ACE-481E-990A-A3F63601EAD4}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name="3. Lag 2021 vs 2024">
+      <style />
+      <size maxheight='900' maxwidth='1200' minheight='900' minwidth='1200' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='6000' id='2' type-v2='text' w='98400' x='800' y='800'>
+            <formatted-text>
+              <run bold='true' fontsize='18'>Same jab peak, very different aftermath: 2021 vs 2024</run>
+            </formatted-text>
+          </zone>
+          <zone h='62000' id='3' name="Lag 2021" w='49000' x='800' y='7000' />
+          <zone h='62000' id='4' name="Lag 2024" w='49000' x='50200' y='7000' />
+          <zone h='8000' id='5' name="Lag 2024" pane-specification-id='0' param='[federated.rmdz91s9rumr3dwb839jgzzw0dfs].[none:series:nk]' type-v2='color' w='30000' x='800' y='69500' />
+          <zone h='29700' id='6' name="Lag KPIs" w='68000' x='31200' y='69500' />
+        </zone>
+      </zones>
+      <simple-id uuid='{B6BC0DA1-883C-ABD3-2214-2068A757417C}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name="4. Data overview">
+      <style />
+      <size maxheight='900' maxwidth='1200' minheight='900' minwidth='1200' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='6000' id='2' type-v2='text' w='98400' x='800' y='800'>
+            <formatted-text>
+              <run bold='true' fontsize='18'>10 data streams from UKHSA, 2020 to 2025</run>
+            </formatted-text>
+          </zone>
+          <zone h='92200' id='3' name="Data streams" w='98400' x='800' y='7000' />
+        </zone>
+      </zones>
+      <simple-id uuid='{A91556E6-E333-235E-5A88-2AE384B3F5BA}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='dashboard' name="1. Autumn 2024 booster">
+      <viewpoints>
+        <viewpoint name="2024 COVID deaths">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="2024 PCR positivity">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="2024 booster jabs">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="2024 hospital admissions">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="Lag KPIs">
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <device-preview visible='false' />
+      <simple-id uuid='{55606943-E877-EBBE-A6C9-F4BAA15146FA}' />
+    </window>
+    <window class='dashboard' name="2. Vaccines 2020-23">
+      <viewpoints>
+        <viewpoint name="Admissions by month">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="Deaths by month">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="Doses by month">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="Positivity by month">
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <device-preview visible='false' />
+      <simple-id uuid='{31E405A4-4084-67DC-8CC9-E1F4E9AFFC05}' />
+    </window>
+    <window class='dashboard' name="3. Lag 2021 vs 2024">
+      <viewpoints>
+        <viewpoint name="Lag 2021">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="Lag 2024">
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name="Lag KPIs">
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <device-preview visible='false' />
+      <simple-id uuid='{1F6B41C5-1EB2-E2FD-BD5C-0D0B9E57CF33}' />
+    </window>
+    <window class='dashboard' name="4. Data overview">
+      <viewpoints>
+        <viewpoint name="Data streams">
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <device-preview visible='false' />
+      <simple-id uuid='{2F987F67-B57B-3CAE-765D-C80BF1253FBD}' />
+    </window>
+    <window class='worksheet' name="2024 booster jabs">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BD8F143A-0D28-8673-F814-61DB96582D9B}' />
+    </window>
+    <window class='worksheet' name="2024 hospital admissions">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CC625798-DE30-B228-4F4E-D020854252AC}' />
+    </window>
+    <window class='worksheet' name="2024 COVID deaths">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{24DD64B6-19C9-1B6E-CFE9-7ED6A46BC77D}' />
+    </window>
+    <window class='worksheet' name="2024 PCR positivity">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5185F42F-36D9-AEAD-EBCB-1A55B33679BC}' />
+    </window>
+    <window class='worksheet' name="Lag KPIs">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{6EFE4F4C-8351-CE07-BFB7-2DDE2ED19BE9}' />
+    </window>
+    <window class='worksheet' name="Doses by month">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7C1A93D9-6588-9D10-2E63-A2EAD48A4C4E}' />
+    </window>
+    <window class='worksheet' name="Admissions by month">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C19A6428-C3A1-D844-4867-2AB31EF503A8}' />
+    </window>
+    <window class='worksheet' name="Deaths by month">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2AAE501B-FB38-DE6D-301C-45F2CB718341}' />
+    </window>
+    <window class='worksheet' name="Positivity by month">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A35B833E-E209-6D07-9656-E49031185198}' />
+    </window>
+    <window class='worksheet' name="Lag 2021">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{09BE0098-6FCC-4AC6-0F11-6C4FA5315FF8}' />
+    </window>
+    <window class='worksheet' name="Lag 2024">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A305ABDC-210A-2B93-B69F-CD4DE5745FE6}' />
+    </window>
+    <window class='worksheet' name="Data streams">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{19885466-1DE0-8280-24A1-5A724FDDC439}' />
+    </window>
+  </windows>
+</workbook>
