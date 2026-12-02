@@ -18,7 +18,7 @@ booster campaign. Then I asked: when jabs go up, what happens next, and how long
 > worked too (deaths fell from **31K a month to under 500**), but the winter 2021 booster ran
 > straight into **Omicron**, so the lag got messy. Boosters work, *if the timing is right*.
 
-*A 2025 project, built for 24COP511 Big Data Analytics & Visualisation.
+*A 2025 project, built for the Msc Data Science course: Big Data Analytics & Visualisation.
 Python for the data pipeline, Tableau for the analysis and dashboards.*
 
 **🔗 Interactive dashboards on Tableau Public: [1. Autumn 2024](https://public.tableau.com/app/profile/ioanna.malli4218/viz/covid_boosters/1_Autumn2024booster) · [2. Vaccines 2020-23](https://public.tableau.com/app/profile/ioanna.malli4218/viz/covid_boosters/2_Vaccines2020-23) · [3. Lag 2021 vs 2024](https://public.tableau.com/app/profile/ioanna.malli4218/viz/covid_boosters/3_Lag2021vs2024)**
