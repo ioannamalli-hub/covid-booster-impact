@@ -23,15 +23,6 @@ Python for the data pipeline, Tableau for the analysis and dashboards.*
 
 **🔗 Interactive dashboards on Tableau Public: [1. Autumn 2024](https://public.tableau.com/app/profile/ioanna.malli4218/viz/covid_boosters/1_Autumn2024booster) · [2. Vaccines 2020-23](https://public.tableau.com/app/profile/ioanna.malli4218/viz/covid_boosters/2_Vaccines2020-23) · [3. Lag 2021 vs 2024](https://public.tableau.com/app/profile/ioanna.malli4218/viz/covid_boosters/3_Lag2021vs2024)**
 
-### The dashboards (built in Tableau)
-
-| | |
-|---|---|
-| ![Autumn 2024 booster](charts/dashboards/1_autumn_2024.png) | ![Vaccines 2020-23](charts/dashboards/2_vaccines_2020_23.png) |
-| **1. Autumn 2024 booster**: jabs, admissions, deaths and positivity on the same weeks | **2. Vaccines 2020-23**: every dose type vs outcomes, with the rollout milestones |
-| ![Lag 2021 vs 2024](charts/dashboards/3_lag_2021_vs_2024.png) | ![Data overview](charts/dashboards/4_data_overview.png) |
-| **3. Lag 2021 vs 2024**: both campaigns lined up on weeks since peak jabs | **4. Data overview**: the 10 UKHSA data streams behind it |
-
 ---
 
 ## The 3 questions
@@ -42,7 +33,7 @@ Python for the data pipeline, Tableau for the analysis and dashboards.*
 
 ## 1. Autumn 2024: textbook 📚
 
-![Autumn 2024](charts/autumn_2024.png)
+![Dashboard 1: Autumn 2024 booster](charts/dashboards/1_autumn_2024.png)
 
 - **7 million** booster jabs for over-65s, with the peak in the week of **7 October 2024** (1.7M in one week 🤯)
 - 🏥 **Admissions** peaked 1 week later at ~3,000 a week, and were below the average **5 weeks** after peak jabs. They stayed there all the way to March.
@@ -54,7 +45,7 @@ hospitalisations/deaths (that's roughly how long your immune system takes to res
 
 ## 2. 2020–2023: the big picture
 
-![History](charts/history_2020_2023.png)
+![Dashboard 2: Vaccines 2020-23](charts/dashboards/2_vaccines_2020_23.png)
 
 - **1st and 2nd doses (early 2021):** admissions fell from **102K in January 2021 to 2.5K by May**. Deaths from 31K a month to under 500. Huge.
 - **Boosters (late 2021):** 14.4M jabs in December 2021 alone, but **Omicron** arrived at the same time and admissions went *up* to 54K in January 2022.
@@ -62,7 +53,7 @@ hospitalisations/deaths (that's roughly how long your immune system takes to res
 
 ## 3. The lag: 2021 vs 2024 ⏱️
 
-![Lag](charts/lag_2021_vs_2024.png)
+![Dashboard 3: Lag 2021 vs 2024](charts/dashboards/3_lag_2021_vs_2024.png)
 
 Both campaigns lined up on "weeks since peak uptake", each scaled to its own max so millions
 (2021) and thousands (2024) fit on one axis.
@@ -88,15 +79,6 @@ contagious variant. Same jabs, different conditions.
 5. **Measure the lag**: weeks from peak jabs to peak outcome, and to "stays below average"
 6. **Visualise it** in Tableau: 4 dashboards with reference lines for the averages and the rollout milestones
 
-### The dashboards
-
-| Dashboard | What it shows |
-|---|---|
-| 1. Autumn 2024 booster | Weekly jabs, admissions, deaths and positivity stacked on the same weeks, plus the lag KPIs |
-| 2. Vaccines 2020-23 | Monthly doses by type vs admissions, deaths and positivity, with the rollout milestones |
-| 3. Lag 2021 vs 2024 | Both booster campaigns lined up on "weeks since peak jabs" |
-| 4. Data overview | The 10 data streams and how much time each covers |
-
 Sheet-by-sheet details are in [tableau/README.md](tableau/README.md).
 
 ```
@@ -107,13 +89,12 @@ Sheet-by-sheet details are in [tableau/README.md](tableau/README.md).
 ├── src/
 │   ├── fetch_data.py          # 1. downloads everything from UKHSA
 │   ├── clean.py               # 2. England only, one row per day, cleaning rules + checks
-│   ├── build_tableau_data.py  # 3. weekly/monthly rollups, lag calculation, Tableau tables
-│   └── preview_charts.py      # the PNGs in this README
+│   └── build_tableau_data.py  # 3. weekly/monthly rollups, lag calculation, Tableau tables
 ├── tableau/
 │   ├── covid_boosters.twbx    # the Tableau workbook, extracts packed in (open this one)
 │   ├── covid_boosters.twb     # the same workbook, reading the CSVs live
 │   └── README.md              # what's in it + how to publish
-└── charts/
+└── charts/                    # banner + dashboard screenshots
 ```
 
 ### Run it yourself
@@ -123,7 +104,6 @@ pip install -r requirements.txt
 python src/fetch_data.py          # ~2 min
 python src/clean.py
 python src/build_tableau_data.py
-python src/preview_charts.py
 ```
 
 Then open `tableau/covid_boosters.twbx` in Tableau (or the `.twb` to read the fresh CSVs live).
@@ -150,6 +130,8 @@ Two sources, both from the **UK Health Security Agency (UKHSA)**, England only:
 | Hospital admissions a day | data dashboard | Aug 2020 – Mar 2025 |
 | COVID deaths a week (ONS registrations) | archive (2020) + data dashboard (2021 on) | Mar 2020 – Mar 2025 |
 | PCR tests, cases, 7-day positivity | data dashboard | Mar 2020 – Mar 2025 |
+
+![Dashboard 4: Data overview](charts/dashboards/4_data_overview.png)
 
 ### Data cleaning choices
 

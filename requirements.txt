@@ -1,4 +1,3 @@
 pandas>=2.2
 requests
 remotezip
-matplotlib
